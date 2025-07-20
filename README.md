@@ -9,7 +9,7 @@ Left Click - Place the selected object (indicated by the image in the top left c
 Right Click - Remove the object closest to the mouse cursor <br/>
 WASD - Move the camera
 
-# Loading and Saving
+# Saving and Loading
 At the top of the window, there are two buttons "Save" and "Load" <br/>
 Clicking the "Save" button will save all the images in the environment (as well as there posistion) to a JSON file <br/>
 -> You can only store one enviornment at a time <br/>
