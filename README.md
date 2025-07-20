@@ -4,7 +4,7 @@ A college project which helped me understand more about Java, GUI's, and running
 
 # Controls
 
-Left Click - Place the selected object (indicated by the top in the top left corner) <br/>
--> Left clicking in the top left corner will change the selected object <br/> <br/>
+Left Click - Place the selected object (indicated by the image in the top left corner) <br/>
+-> Left clicking in the top left corner will change the selected object <br/>
 Right Click - Remove the object closest to the mouse cursor <br/>
-WASD - Move the camera <br/>
+WASD - Move the camera
