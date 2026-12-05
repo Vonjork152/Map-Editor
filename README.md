@@ -1,16 +1,26 @@
 # Map-Editor
 
-A college project which helped me understand more about Java, GUI's, and running code in seperate files. This program creates an environment where you can place and remove images.
+A beginner project to help me understand more about Java, GUI's, and running code in separate files. This program creates an environment where you can place and remove images on a flat 2D space. The project was designed to be used on a `windows` environment 
+
+# Requirements
+- Install [Java](https://www.oracle.com/java/technologies/downloads/).
+
+# Build and Run
+Navigate to the project directory in your terminal and run the following command:
+```terminal
+run.bat
+```
 
 # Controls
 
-Left Click - Place the selected object (indicated by the image in the top left corner) <br/>
--> Left clicking in the top left corner will change the selected object <br/>
-Right Click - Remove the object closest to the mouse cursor <br/>
-WASD - Move the camera
+- `Left Click` - Place the selected object (indicated by the image in the top left corner) <br/>
+  - Left clicking in the top left corner will change the selected object <br/>
+- `Right Click` - Remove the object closest to the mouse cursor <br/>
+- `WASD` - Move the camera
 
 # Saving and Loading
+
 At the top of the window, there are two buttons "Save" and "Load" <br/>
-Clicking the "Save" button will save all the images in the environment (as well as there posistion) to a JSON file (called map.json) <br/>
--> You can only store one enviornment at a time <br/>
-Clicking the "Load" button will clear the current enviornment and load all the images stored in map.json into the program
+- Clicking the "Save" button will save all the images in the environment (as well as there posistion) to a JSON file (called map.json) <br/>
+  - You can only store one enviornment at a time <br/>
+- Clicking the "Load" button will clear the current enviornment and load all the images stored in map.json into the program
