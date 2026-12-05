@@ -29,7 +29,7 @@ run.bat
 
 # Saving and Loading
 
-At the top of the window, there are two buttons "Save" and "Load" <br/>
-- Clicking the "Save" button will save all the images in the environment (as well as there posistion) to a JSON file (called map.json) <br/>
+At the top of the window, there are two buttons `Save` and `Load` <br/>
+- Clicking the `Save` button will save all the images in the environment to a JSON file called `map.json`
   - You can only store one enviornment at a time <br/>
-- Clicking the "Load" button will clear the current enviornment and load all the images stored in map.json into the program
+- Clicking the `Load` button will clear the current enviornment and load all the images stored in map.json into the program
