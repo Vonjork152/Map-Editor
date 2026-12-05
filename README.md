@@ -1,6 +1,6 @@
 # Map-Editor
 
-A beginner project to help me understand more about Java, GUI's, and running code in separate files. This program creates an environment where you can place and remove images on a flat 2D space.
+A beginner project to gain experience working in Java, creating GUI's, and running code in separate files. This program creates an environment where you can place and remove images on a flat 2D space.
 
 <img width="580" height="587" alt="Screenshot 2026-12-04 225017" src="https://github.com/user-attachments/assets/a18600b0-4307-46e9-8837-11c5c9a9c165" />
 
