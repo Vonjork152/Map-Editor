@@ -1,13 +1,20 @@
 # Map-Editor
 
-A beginner project to help me understand more about Java, GUI's, and running code in separate files. This program creates an environment where you can place and remove images on a flat 2D space. The project was designed to be used on a `windows` environment 
+A beginner project to help me understand more about Java, GUI's, and running code in separate files. This program creates an environment where you can place and remove images on a flat 2D space.
 
 # Requirements
 - Install [Java](https://www.oracle.com/java/technologies/downloads/).
 
 # Build and Run
-Navigate to the project directory in your terminal and run the following command:
-```terminal
+Navigate to the project directory in any terminal.
+
+For Linux/macOS environments, run:
+```sh
+./run.sh
+```
+
+For windows environments, run:
+```cmd
 run.bat
 ```
 
