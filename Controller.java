@@ -4,6 +4,7 @@ import java.awt.event.KeyListener;
 import java.awt.event.KeyEvent;
 import java.awt.event.ActionListener;
 import java.awt.event.ActionEvent;
+import java.io.File;
 import java.io.FileWriter; 
 import java.io.IOException;
 import java.nio.file.Files;
@@ -227,6 +228,14 @@ class Controller implements MouseListener, KeyListener, ActionListener
 		else if (e.getSource() == this.view.load_button)
 		{
 			
+			//Verify map.json file exists in local directory
+			File file = new File("map.json");
+			boolean exists = file.exists();
+
+			if(exists == false) {
+				return;
+			}
+			
 			try {
 				String content = new String(Files.readAllBytes(Paths.get("map.json")));
 				Json map = Json.parse(content);
@@ -236,7 +245,8 @@ class Controller implements MouseListener, KeyListener, ActionListener
 				System.exit(1);
 			}
 			
-		} else {
+		} 
+		else {
 			throw new RuntimeException("An unrecognized button was pushed");
 		}
 
